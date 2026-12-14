@@ -1,8 +1,8 @@
 # Mercado livre de energia e comercialização varejista
 
-**Felipe Figueiró · Pesquisa aplicada em mercados de energia, regulação e inteligência comercial**
+**Felipe Figueiró · Pesquisa aplicada em mercados de energia, regulação e inteligência comercial** · [ORCID](https://orcid.org/0009-0004-5838-2555)
 
-**Português** · [English](./README.md) · [Portfólio de pesquisa](https://github.com/engineer-insight/engineer-insight/blob/main/README.pt-BR.md)
+**Português** · [English](./README.md) · [Portfólio de pesquisa](https://github.com/engineer-insight/engineer-insight/blob/main/README.pt-BR.md) · [Como citar](./CITATION.md)
 
 Como a abertura do mercado de energia pode se traduzir em competição efetiva, escolhas informadas pelos consumidores e modelos de negócio viáveis? Esta linha investiga o Ambiente de Contratação Livre (ACL), a comercialização varejista e a interação entre desenho regulatório, economia do mercado e comportamento do consumidor.
 
