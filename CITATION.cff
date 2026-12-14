@@ -1,0 +1,26 @@
+cff-version: "1.2.0"
+message: "Please cite this research index as indicated below. For individual findings, cite the original publication listed in CITATION.md."
+title: "Brazilian electricity markets and retail competition"
+authors:
+  - family-names: "Figueiró"
+    given-names: "Felipe"
+    orcid: "https://orcid.org/0009-0004-5838-2555"
+url: "https://github.com/engineer-insight/brazil-electricity-market"
+keywords:
+  - "electricity-markets"
+  - "retail-energy"
+  - "market-liberalization"
+  - "energy-economics"
+  - "market-intelligence"
+  - "energy-policy"
+  - "energy-regulation"
+  - "brazil"
+  - "applied-research"
+preferred-citation:
+  type: generic
+  title: "Brazilian electricity markets and retail competition"
+  authors:
+    - family-names: "Figueiró"
+      given-names: "Felipe"
+      orcid: "https://orcid.org/0009-0004-5838-2555"
+  url: "https://github.com/engineer-insight/brazil-electricity-market"
