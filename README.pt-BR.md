@@ -27,7 +27,7 @@ A pesquisa aborda decisões concretas de comercializadoras, varejistas, consumid
 | Digitalização e Open Energy | Como acesso às informações de consumo e interoperabilidade podem facilitar comparação, migração e novos serviços? |
 | Flexibilidade e produtos varejistas | Como a flexibilidade do consumo e os recursos distribuídos podem ser incorporados às decisões econômicas e comerciais? |
 
-A agenda delimita os temas de investigação e análise, sem pressupor que existam publicações concluídas em todas as categorias.
+A agenda delimita o escopo dos estudos de mercado.
 
 ## Pesquisas e referências públicas
 
@@ -40,7 +40,7 @@ A agenda delimita os temas de investigação e análise, sem pressupor que exist
 
 ## Indicadores e prática analítica
 
-O **IPC-Varejista** é uma iniciativa de inteligência de mercado desta linha de pesquisa. Os materiais públicos são referenciados pela AXIONN. Motores de cálculo proprietários, bases tratadas e implementações comerciais não são disponibilizados aqui.
+O **IPC-Varejista** é uma iniciativa de inteligência de mercado desta linha de pesquisa, com análises disponibilizadas pela AXIONN.
 
 A análise diferencia elegibilidade de migração efetiva, participação de mercado de consumo e cenários de resultados observados. Indicadores publicados devem estar acompanhados de suas definições, períodos de referência e fontes.
 
@@ -54,7 +54,7 @@ Fontes institucionais: [CCEE](https://www.ccee.org.br/) · [ANEEL](https://www.g
 
 ## Divulgação
 
-Este repositório constitui um índice de pesquisas e publicações, não uma distribuição de software comercial. São disponibilizados apenas materiais públicos e referências autorizadas. Modelos proprietários, informações de clientes, pesquisas inéditas e ferramentas comerciais permanecem reservados.
+O acervo reúne pesquisas, publicações técnicas e referências setoriais.
 
 [Currículo Lattes](https://lattes.cnpq.br/5377588541788563) · [AXIONN](https://axionnenergia.com/sobre)
 

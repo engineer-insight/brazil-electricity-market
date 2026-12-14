@@ -27,7 +27,7 @@ The research addresses practical decisions faced by suppliers, retailers, consum
 | Digitalization and Open Energy | How might access to consumer information and interoperability enable comparison, migration and new services? |
 | Flexibility and retail products | How can demand flexibility and distributed resources be reflected in economic and commercial decisions? |
 
-The agenda describes research and analysis themes, not completed publications in every category.
+The agenda defines the scope of market research and analysis.
 
 ## Public research and references
 
@@ -40,7 +40,7 @@ The agenda describes research and analysis themes, not completed publications in
 
 ## Indicators and analytical practice
 
-**IPC-Varejista** is a market-intelligence initiative within this research area. Public materials are linked through AXIONN. Proprietary calculation engines, underlying processed datasets and commercial implementation are not released here.
+**IPC-Varejista** is a market-intelligence initiative within this research area, with analyses available through AXIONN.
 
 Analysis distinguishes eligibility from effective migration, market participation from consumption, and scenarios from observed results. Definitions, reference periods and sources should accompany published indicators.
 
@@ -54,7 +54,7 @@ Primary-source entry points: [CCEE](https://www.ccee.org.br/) · [ANEEL](https:/
 
 ## Publication policy
 
-This repository is a research and publication index, not a commercial software distribution. Only cleared public materials and public references are included. Proprietary models, client information, unpublished research and commercial tools remain private.
+This collection presents research, technical publications and sector references.
 
 [Lattes CV](https://lattes.cnpq.br/5377588541788563) · [AXIONN](https://axionnenergia.com/sobre)
 
