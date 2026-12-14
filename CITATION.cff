@@ -3,7 +3,7 @@ message: "Please cite this research index as indicated below. For individual fin
 title: "Brazilian electricity markets and retail competition"
 authors:
   - family-names: "Figueiró"
-    given-names: "Felipe"
+    given-names: "Felipe Alves"
     orcid: "https://orcid.org/0009-0004-5838-2555"
 url: "https://github.com/engineer-insight/brazil-electricity-market"
 keywords:
@@ -21,6 +21,6 @@ preferred-citation:
   title: "Brazilian electricity markets and retail competition"
   authors:
     - family-names: "Figueiró"
-      given-names: "Felipe"
+      given-names: "Felipe Alves"
       orcid: "https://orcid.org/0009-0004-5838-2555"
   url: "https://github.com/engineer-insight/brazil-electricity-market"

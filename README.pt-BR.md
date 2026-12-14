@@ -27,8 +27,6 @@ A pesquisa aborda decisões concretas de comercializadoras, varejistas, consumid
 | Digitalização e Open Energy | Como acesso às informações de consumo e interoperabilidade podem facilitar comparação, migração e novos serviços? |
 | Flexibilidade e produtos varejistas | Como a flexibilidade do consumo e os recursos distribuídos podem ser incorporados às decisões econômicas e comerciais? |
 
-A agenda delimita o escopo dos estudos de mercado.
-
 ## Pesquisas e referências públicas
 
 | Material | Escopo |
@@ -38,18 +36,36 @@ A agenda delimita o escopo dos estudos de mercado.
 | [Mercado livre na baixa tensão](https://axionnenergia.com/modelos/mercado-livre-bt) | Material público educativo e de mercado da AXIONN. |
 | [Nota Técnica II · Aderência tarifária](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf) | Pesquisa técnica publicada sobre heterogeneidade dos perfis de consumo e resultados tarifários. |
 
+## Evidências de mercado publicadas
+
+A análise da [AXIONN sobre mercado e carteira](https://axionnenergia.com/modelos/mercado-livre-bt) utiliza a base mensal de consumo por ambiente de comercialização da CCEE (`CONSUMO_MENSAL_AMBIENTE_COMERCIALIZACAO`).
+
+| Período | Consumo médio no ACL (GWmed) | Participação no consumo contabilizado |
+| :--- | ---: | ---: |
+| 2024 | 28,39 | 39,3% |
+| 2025 | 30,58 | 42,3% |
+| Janeiro a março de 2026 | 29,84 | 40,3% |
+
+O recorte de 2026 compreende apenas o primeiro trimestre. Os valores são médias das medições mensais no período publicado, não previsões anuais.
+
+No artigo [Abertura do mercado livre: escala e perfis](https://www.jornaldocomercio.com/opiniao/2026/09/1261004-abertura-do-mercado-livre-escala-e-perfis.html), publicado no Jornal do Comércio em 01/09/2026, apresentei um recorte das áreas de concessão da RGE e da CEEE no Rio Grande do Sul: mais de **4,6 milhões de unidades consumidoras** nos subgrupos considerados, das quais cerca de **400 mil no B3**. A classificação tarifária não equivale à quantidade de consumidores efetivamente elegíveis ou migrados. A análise relaciona a escala de mercado à heterogeneidade dos perfis de consumo, à previsibilidade e à adequação das ofertas.
+
 ## Indicadores e prática analítica
 
-O **IPC-Varejista** é uma iniciativa de inteligência de mercado desta linha de pesquisa, com análises disponibilizadas pela AXIONN.
+### IPC-Varejista
 
-A análise diferencia elegibilidade de migração efetiva, participação de mercado de consumo e cenários de resultados observados. Indicadores publicados devem estar acompanhados de suas definições, períodos de referência e fontes.
+Desenvolvi o **IPC-Varejista** como iniciativa autoral de inteligência competitiva com informações da CCEE, orientada à comparação do desempenho e posicionamento das comercializadoras varejistas. A análise distingue elegibilidade de migração efetiva, participação de mercado de consumo e cenários de resultados observados.
+
+[Abordagem e desenvolvimento do indicador](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/retail-intelligence.pt-BR.md) · [Análises setoriais da AXIONN](https://axionnenergia.com/intelligence).
+
+Os dados de consumo e de escala apresentados acima têm recortes próprios e não constituem pontuações do IPC-Varejista.
 
 Fontes institucionais: [CCEE](https://www.ccee.org.br/) · [ANEEL](https://www.gov.br/aneel/pt-br) · [MME](https://www.gov.br/mme/pt-br) · [EPE](https://www.epe.gov.br/pt).
 
 ## Conexões com as outras linhas de pesquisa
 
-- [Tarifas e baixa tensão](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md) — conta de energia, padrões de consumo e sinais tarifários relevantes às decisões varejistas.
-- [Operação e flexibilidade do SIN](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/README.pt-BR.md) — relação entre condições sistêmicas, flexibilidade e valor econômico.
+- [Tarifas e baixa tensão](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/README.pt-BR.md): conta de energia, padrões de consumo e sinais tarifários relevantes às decisões varejistas.
+- [Operação e flexibilidade do SIN](https://github.com/engineer-insight/brazil-power-system-flexibility/blob/main/README.pt-BR.md): relação entre condições sistêmicas, flexibilidade e valor econômico.
 - [Portfólio integrado de pesquisa](https://github.com/engineer-insight/engineer-insight/blob/main/research/README.pt-BR.md).
 
 ## Divulgação
@@ -60,4 +76,5 @@ O acervo reúne pesquisas, publicações técnicas e referências setoriais.
 
 ---
 
-**Copyright © 2026 Felipe Figueiró. Todos os direitos reservados.** O acesso público não constitui licença de código aberto. Citações acadêmicas com atribuição são bem-vindas; materiais de terceiros e obras em coautoria mantêm seus respectivos termos. [Direitos autorais e condições de uso](./COPYRIGHT.md).
+**Copyright © 2026 Felipe Figueiró. Todos os direitos reservados.** Citações acadêmicas com atribuição são bem-vindas.
+[Direitos autorais e condições de uso](./COPYRIGHT.md).

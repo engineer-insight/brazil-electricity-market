@@ -27,8 +27,6 @@ The research addresses practical decisions faced by suppliers, retailers, consum
 | Digitalization and Open Energy | How might access to consumer information and interoperability enable comparison, migration and new services? |
 | Flexibility and retail products | How can demand flexibility and distributed resources be reflected in economic and commercial decisions? |
 
-The agenda defines the scope of market research and analysis.
-
 ## Public research and references
 
 | Material | Scope |
@@ -38,18 +36,36 @@ The agenda defines the scope of market research and analysis.
 | [Free electricity market in low voltage](https://axionnenergia.com/modelos/mercado-livre-bt) | Public AXIONN educational and market material. |
 | [Technical Note II · Tariff suitability](https://github.com/engineer-insight/brazil-time-of-use-tariffs/blob/main/publications/2026-12-09_Nota_Tecnica_II_Rev3.pdf) | Published technical research; consumer load-profile heterogeneity and tariff outcomes. |
 
+## Published market evidence
+
+[AXIONN's market and portfolio analysis](https://axionnenergia.com/modelos/mercado-livre-bt) uses CCEE's monthly consumption dataset by contracting environment (`CONSUMO_MENSAL_AMBIENTE_COMERCIALIZACAO`).
+
+| Period | Average ACL consumption (average GW) | Share of accounted consumption |
+| :--- | ---: | ---: |
+| 2024 | 28.39 | 39.3% |
+| 2025 | 30.58 | 42.3% |
+| January to March 2026 | 29.84 | 40.3% |
+
+The 2026 period covers only the first quarter. Values are averages of monthly measurements in the published period, not annual forecasts.
+
+In [Abertura do mercado livre: escala e perfis](https://www.jornaldocomercio.com/opiniao/2026/09/1261004-abertura-do-mercado-livre-escala-e-perfis.html), published by Jornal do Comércio on 1 September 2026, I examined the RGE and CEEE concession areas in Rio Grande do Sul: over **4.6 million consumer units** in the subgroups considered, including approximately **400,000 B3 units**. Tariff classification is distinct from the number of eligible consumers or actual migrations. The analysis relates market scale to heterogeneous demand profiles, predictability and the suitability of offers.
+
 ## Indicators and analytical practice
 
-**IPC-Varejista** is a market-intelligence initiative within this research area, with analyses available through AXIONN.
+### IPC-Varejista
 
-Analysis distinguishes eligibility from effective migration, market participation from consumption, and scenarios from observed results. Definitions, reference periods and sources should accompany published indicators.
+I developed **IPC-Varejista** as a competitive-intelligence initiative using CCEE information to compare retail electricity suppliers' performance and positioning. The analysis distinguishes eligibility from actual migration, market participation from consumption, and scenarios from observed results.
 
-Primary-source entry points: [CCEE](https://www.ccee.org.br/) · [ANEEL](https://www.gov.br/aneel/pt-br) · [MME](https://www.gov.br/mme/pt-br) · [EPE](https://www.epe.gov.br/pt).
+[Indicator approach and development](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/retail-intelligence.md) · [AXIONN sector analyses](https://axionnenergia.com/intelligence).
+
+The consumption and market-size figures above relate to their own respective study populations and are not IPC-Varejista scores.
+
+Institutional sources: [CCEE](https://www.ccee.org.br/) · [ANEEL](https://www.gov.br/aneel/pt-br) · [MME](https://www.gov.br/mme/pt-br) · [EPE](https://www.epe.gov.br/pt).
 
 ## Connections to other research areas
 
-- [Tariffs and low-voltage consumers](https://github.com/engineer-insight/brazil-time-of-use-tariffs) — customer bills, consumption patterns and the price signals relevant to retail decisions.
-- [Power-system operation and flexibility](https://github.com/engineer-insight/brazil-power-system-flexibility) — the link between system conditions, flexibility and economic value.
+- [Tariffs and low-voltage consumers](https://github.com/engineer-insight/brazil-time-of-use-tariffs): customer bills, consumption patterns and the price signals relevant to retail decisions.
+- [Power-system operation and flexibility](https://github.com/engineer-insight/brazil-power-system-flexibility): the link between system conditions, flexibility and economic value.
 - [Integrated research portfolio](https://github.com/engineer-insight/engineer-insight/blob/main/research/README.md).
 
 ## Publication policy
@@ -60,4 +76,5 @@ This collection presents research, technical publications and sector references.
 
 ---
 
-**Copyright © 2026 Felipe Figueiró. All rights reserved.** Public access does not constitute an open-source license. Academic citation with attribution is welcome; third-party and co-authored materials retain their respective terms. [Copyright and permitted use](./COPYRIGHT.md).
+**Copyright © 2026 Felipe Figueiró. All rights reserved.** Academic citation with attribution is welcome.
+[Copyright and permitted use](./COPYRIGHT.md).
