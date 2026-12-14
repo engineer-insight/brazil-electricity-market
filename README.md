@@ -1,8 +1,8 @@
 # Brazilian electricity markets and retail competition
 
-**Felipe Figueiró · Applied research in electricity markets, regulation and commercial intelligence**
+**Felipe Figueiró · Applied research in electricity markets, regulation and commercial intelligence** · [ORCID](https://orcid.org/0009-0004-5838-2555)
 
-[Português](./README.pt-BR.md) · **English** · [Research portfolio](https://github.com/engineer-insight)
+[Português](./README.pt-BR.md) · **English** · [Research portfolio](https://github.com/engineer-insight) · [Citation guide](./CITATION.md)
 
 How can electricity-market liberalization translate into effective competition, informed consumer choices and viable business models? This research area examines the Brazilian free contracting environment (ACL), retail commercialization and the interaction between regulatory design, market economics and consumer behavior.
 
