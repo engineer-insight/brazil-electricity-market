@@ -18,13 +18,13 @@ How can electricity-market liberalization translate into effective competition, 
 
 The 2026 period covers only the first quarter. Values are averages of monthly measurements in the published period, not annual forecasts.
 
-In [Abertura do mercado livre: escala e perfis](https://www.jornaldocomercio.com/opiniao/2026/09/1261004-abertura-do-mercado-livre-escala-e-perfis.html), published by Jornal do Comércio on 1 September 2026, I examined the RGE and CEEE concession areas in Rio Grande do Sul: over **4.6 million consumer units** in the subgroups considered, including approximately **400,000 B3 units**. Tariff classification is distinct from the number of eligible consumers or actual migrations. The analysis relates market scale to heterogeneous demand profiles, predictability and the suitability of offers.
+In [Abertura do mercado livre: escala e perfis](https://www.jornaldocomercio.com/opiniao/2026/09/1261004-abertura-do-mercado-livre-escala-e-perfis.html), published by Jornal do Comércio on 1 September 2026, I examined the concession areas of two Rio Grande do Sul distribution utilities (RGE and CEEE): over **4.6 million consumer units** in the subgroups considered, including approximately **400,000 units in tariff subgroup B3**. Tariff classification is distinct from the number of eligible consumers or actual migrations. The analysis relates market scale to heterogeneous demand profiles, predictability and the suitability of offers.
 
 ## Indicators and analytical practice
 
 ### IPC-Varejista
 
-I developed **IPC-Varejista** as a competitive-intelligence initiative using CCEE information to compare retail electricity suppliers' performance and positioning. The analysis distinguishes eligibility from actual migration, market participation from consumption, and scenarios from observed results.
+I developed **IPC-Varejista** as a competitive-intelligence initiative using data from Brazil's electricity trading chamber (CCEE) to compare retail electricity suppliers' performance and positioning. The analysis distinguishes eligibility from actual migration, market participation from consumption, and scenarios from observed results.
 
 [Indicator approach and development](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/retail-intelligence.md) · [AXIONN sector analyses](https://axionnenergia.com/intelligence).
 
