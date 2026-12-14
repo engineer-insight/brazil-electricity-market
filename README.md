@@ -1,10 +1,20 @@
 # Brazilian electricity markets and retail competition
 
-**Felipe Figueiró · Applied research in electricity markets, regulation and commercial intelligence** · [ORCID](https://orcid.org/0009-0004-5838-2555)
+**Felipe Figueiró · Electrical engineer and energy consultant · Electricity sector since 2014** · [ORCID](https://orcid.org/0009-0004-5838-2555)
 
 [Português](./README.pt-BR.md) · **English** · [Research portfolio](https://github.com/engineer-insight) · [Citation guide](./CITATION.md)
 
 How can electricity-market liberalization translate into effective competition, informed consumer choices and viable business models? This research area examines the Brazilian free contracting environment (ACL), retail commercialization and the interaction between regulatory design, market economics and consumer behavior.
+
+## Professional and consulting context
+
+I have worked in Brazil's electricity sector since June 2014 (nearly 13 years of experience as of December 2026), including more than a decade at **GV Energy / ENGIE Soluções (2014–2025)** and independent consulting through **AXIONN since 2025**.
+
+My experience spans consulting for consumers in regulated and free electricity markets, migration feasibility, contract optimization, consumption analysis and energy-cost management, followed by market intelligence, commercial strategy, product development and business development. At AXIONN, this background supports market studies, competitive intelligence, regulatory scenarios and the development of indicators such as IPC-Varejista.
+
+The research addresses practical decisions faced by suppliers, retailers, consumers and energy-service companies, including market entry, customer segmentation, contracting, risk and the assessment of new business models. Public research is distinguished from confidential consulting deliverables and proprietary analytical tools.
+
+[Professional experience](https://github.com/engineer-insight/engineer-insight/blob/main/README.md#professional-experience-and-delivery) · [AXIONN consulting](https://axionnenergia.com/sobre)
 
 ## Research agenda
 

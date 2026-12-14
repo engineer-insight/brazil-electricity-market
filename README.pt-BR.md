@@ -1,10 +1,20 @@
 # Mercado livre de energia e comercialização varejista
 
-**Felipe Figueiró · Pesquisa aplicada em mercados de energia, regulação e inteligência comercial** · [ORCID](https://orcid.org/0009-0004-5838-2555)
+**Felipe Figueiró · Engenheiro eletricista e consultor em energia · Setor elétrico desde 2014** · [ORCID](https://orcid.org/0009-0004-5838-2555)
 
 **Português** · [English](./README.md) · [Portfólio de pesquisa](https://github.com/engineer-insight/engineer-insight/blob/main/README.pt-BR.md) · [Como citar](./CITATION.md)
 
 Como a abertura do mercado de energia pode se traduzir em competição efetiva, escolhas informadas pelos consumidores e modelos de negócio viáveis? Esta linha investiga o Ambiente de Contratação Livre (ACL), a comercialização varejista e a interação entre desenho regulatório, economia do mercado e comportamento do consumidor.
+
+## Contexto profissional e consultoria
+
+Atuo no setor elétrico desde junho de 2014 (cerca de 13 anos de experiência em dezembro de 2026), com mais de uma década na **GV Energy / ENGIE Soluções (2014–2025)** e consultoria independente pela **AXIONN desde 2025**.
+
+Minha experiência reúne consultoria a consumidores nos ambientes regulado e livre, viabilidade de migração, otimização contratual, análise de consumo e gestão de custos de energia, além de inteligência de mercado, estratégia comercial, desenvolvimento de produtos e negócios. Na AXIONN, essa trajetória fundamenta estudos de mercado, inteligência competitiva, cenários regulatórios e o desenvolvimento de indicadores como o IPC-Varejista.
+
+A pesquisa aborda decisões concretas de comercializadoras, varejistas, consumidores e empresas de serviços de energia, incluindo entrada em mercado, segmentação de clientes, contratação, riscos e avaliação de novos modelos de negócio. A pesquisa pública é diferenciada das entregas confidenciais de consultoria e das ferramentas analíticas proprietárias.
+
+[Trajetória profissional](https://github.com/engineer-insight/engineer-insight/blob/main/README.pt-BR.md#trajetória-profissional-e-entregas) · [Consultoria AXIONN](https://axionnenergia.com/sobre)
 
 ## Agenda de pesquisa
 
