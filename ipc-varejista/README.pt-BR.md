@@ -1,15 +1,15 @@
 # IPC-Varejista | Como mudou a composição do mercado?
 
 **Felipe Figueiró · Índice de Performance das Comercializadoras Varejistas de Energia · Desenvolvido desde 2025**  
-[Painel de março de 2026 · PDF](./2026-03_IPC_Varejista_Felipe_Figueiro.pdf) · [English](./README.md) · [Mercado livre de energia](../README.pt-BR.md)
+[Painel de março de 2026 | PDF](./2026-03_IPC_Varejista_Felipe_Figueiro.pdf) | [English](./README.md) | [Mercado livre de energia](../README.pt-BR.md)
 
-Em março de 2026, a quantidade de cargas permaneceu praticamente estável frente a fevereiro, enquanto o volume de energia aumentou 12,28%. Na comparação anual, a quantidade de cargas cresceu mais que o volume de energia. O acompanhamento conjunto permite investigar mudanças na composição da carteira e no consumo.
+De março de 2025 a março de 2026, o número de cargas cresceu **33,44%** e o volume em MW médios aumentou **26,20%** na base convencional. Para uma comercializadora, a diferença importa porque parte do custo de atendimento acompanha o número de unidades, mesmo quando cada uma consome menos.
 
-**Base de dados.** Com dados da CCEE, organizei as cargas e a energia por comercializadora, submercado e estado. Cruzei a pontuação do IPC com o fator de alavancagem e o volume de energia de cada agente. O gráfico de dispersão permite comparar empresas que ocupam posições próximas no ranking, mas atendem carteiras de tamanhos diferentes.
+Organizei os dados da CCEE por comercializadora, submercado e estado. No gráfico de dispersão, cruzei a pontuação do IPC com o fator de alavancagem e o volume de energia de cada agente. Duas empresas próximas no ranking podem administrar carteiras de portes bem diferentes.
 
 [![Painel do IPC com ranking, dispersão, mapa e evolução das 38.963 cargas em março de 2026](./figures/ipc-2026-03-p1.png)](./figures/ipc-2026-03-p1.png)
 
-*Março de 2026, p. 1. A base desta edição ainda excluía as migrações simplificadas via API.* [Abrir o PDF original](./2026-03_IPC_Varejista_Felipe_Figueiro.pdf). O indicador de 14,83 do painel e a razão calculada com os totais agregados são discutidos nos cálculos complementares abaixo.
+*Março de 2026, p. 1. A base desta edição ainda excluía as migrações simplificadas via API.* [Abrir o PDF original](./2026-03_IPC_Varejista_Felipe_Figueiro.pdf).
 
 ## O que os indicadores mostram em março de 2026
 
@@ -19,19 +19,19 @@ Em março de 2026, a quantidade de cargas permaneceu praticamente estável frent
 | Cargas | 38.963 | +0,04% | +33,44% |
 | Energia em MW médios (MW-m) | 2.616,402 | +12,28% | +26,20% |
 
-**A densidade energética das carteiras mudou.** Pelas taxas de crescimento anuais publicadas, a energia média por carga caiu aproximadamente 5,4% frente a março de 2025. Na comparação com fevereiro de 2026, a média subiu cerca de 12,2%. As duas leituras se complementam.
+O painel mostra as quantidades de cargas e varejistas e as variações anuais. O volume de 2.616,402 MW médios e as variações mensais vêm da análise que acompanhou a publicação.
 
-O agregado de março equivale a aproximadamente **14,9 cargas para cada MW médio**, ou **49,0 MWh por carga** em um mês de referência de 730 horas. Esse número ajuda a dimensionar a energia associada à base de atendimento. É preciso considerar também a margem por MWh e o custo de aquisição e atendimento para avaliar a rentabilidade.
+A partir dessas taxas, estimei que o consumo em MW médios por carga caiu **5,4% em um ano** e subiu **12,2% em relação a fevereiro**. O período de comparação muda a leitura do mercado.
+
+**Cargas por MW médio.** O painel original registra **14,83**. A divisão das 38.963 cargas pelos 2.616,402 MW médios da análise resulta em **14,89**. Para explicar a diferença, preciso conferir a base e os filtros usados no cálculo original. Mantenho o painel como publicado e identifico separadamente a razão calculada com os totais.
 
 <details>
-<summary>Cálculos complementares e diferença entre indicadores</summary>
+<summary>Cálculos com os dados agregados</summary>
 
-- Variação anual da energia média por carga: (1,2620 ÷ 1,3344 − 1) × 100 ≈ −5,4%.
-- Variação mensal da energia média por carga: (1,1228 ÷ 1,0004 − 1) × 100 ≈ +12,2%.
-- Cargas por MW médio: 38.963 ÷ 2.616,402 ≈ 14,89.
-- MWh por carga em um mês padronizado: (2.616,402 × 730) ÷ 38.963 ≈ 49,0. A referência de 730 horas permite padronizar a leitura entre meses e não é o número de horas de março.
-
-O painel original mostra 14,83 no KPI de cargas por MW-m. Para a razão agregada desta página, utilizei o total de energia divulgado junto à análise de março e o total de cargas do painel. Os valores são próximos, mas a diferença precisa ser conciliada com a base e o filtro originais. O painel permanece inalterado.
+- Variação anual do consumo em MW médios por carga = (1,2620 ÷ 1,3344 − 1) × 100 ≈ −5,4%.
+- Variação mensal = (1,1228 ÷ 1,0004 − 1) × 100 ≈ +12,2%.
+- Cargas por MW médio = 38.963 ÷ 2.616,402 ≈ 14,89.
+- Consumo por carga em um mês de referência de 730 horas = (2.616,402 × 730) ÷ 38.963 ≈ 49,0 MWh. Usei uma duração fixa para a comparação entre meses. Março tem 744 horas.
 
 </details>
 
@@ -39,26 +39,19 @@ A variação do consumo médio por carga pode decorrer de sazonalidade, mudança
 
 ## O mercado sob diferentes recortes
 
-No [painel de março](./2026-03_IPC_Varejista_Felipe_Figueiro.pdf), a evolução do mercado desde janeiro de 2024 aparece junto com:
-
-- Dispersão relacionando a pontuação IPC, o fator de alavancagem do indicador e a dimensão energética de cada agente.
-- Ranking de desempenho segundo o índice autoral.
-- Distribuição de cargas e energia por submercado, além da distribuição territorial da energia por UF.
-- Evolução do número de contratos por MW médio das cinco comercializadoras destacadas no gráfico e movimentação de cargas por agente.
+O [painel de março](./2026-03_IPC_Varejista_Felipe_Figueiro.pdf) acompanha a evolução das cargas desde janeiro de 2024. Para as cinco empresas destacadas, traz também a série de contratos por MW médio. O mapa mostra o volume de energia por estado, enquanto o gráfico por submercado permite comparar o número de cargas e o volume em MW médios.
 
 ### Onde os varejistas disputam as mesmas cargas?
 
-Estudo a participação de grupos ligados a distribuidoras em suas próprias áreas de concessão e a concentração local pelo índice de Herfindahl-Hirschman (HHI). Uma pergunta é se o avanço dos varejistas em uma região se distribui entre vários agentes ou se concentra em um único concorrente. O mapa público mostra a distribuição da energia por estado. A análise por concessão requer um recorte mais detalhado.
+O painel mostra **8.009 cargas no Sul e 5.592 no Nordeste**. Esses totais ajudam a dimensionar cada submercado. Para identificar quem concorre numa área de concessão, preciso localizar as cargas de cada varejista dentro dessa área.
 
-O painel de março apresenta **8.009 cargas no Sul e 5.592 no Nordeste** na base convencional. Esses totais dimensionam os submercados. Para identificar os concorrentes de um varejista menor, é preciso comparar a presença dos agentes dentro da mesma área de concessão e acompanhar a evolução das participações ao longo do tempo.
-
-**Concorrência local.** O ganho de participação em número de cargas pode vir acompanhado de uma queda no consumo médio por carga. A comparação com o volume de energia e a posição dos demais agentes ajuda a dimensionar a operação necessária em cada região.
+Em análises locais, acompanho a participação dos grupos ligados às distribuidoras e a concentração pelo índice de Herfindahl-Hirschman (HHI). Se um grupo perde participação, verifico quanto desse espaço ficou com o maior concorrente e quanto se distribuiu entre os demais.
 
 [Aplicação do IPC à expansão comercial](https://github.com/engineer-insight/energy-decision-support/blob/main/cases/retail-intelligence.pt-BR.md)
 
 ## Evolução da cobertura · Junho de 2026
 
-Ampliei a cobertura da análise para incluir a camada de migração simplificada por API. O total consolidado chegou a 47.847 cargas e a camada API registrou consumo médio por carga de 29,80 MWh, ante 43,07 MWh no procedimento convencional. Essa evolução do IPC permite investigar as necessidades operacionais da expansão varejista.
+Na análise de junho, incorporei os registros do procedimento simplificado via API. Das 47.847 cargas, 9.008 pertenciam a esse grupo. O consumo médio foi de 29,80 MWh por carga, ante 43,07 MWh no convencional. Essa mudança de cobertura impede medir o crescimento do mercado pela diferença entre os totais publicados em março e junho.
 
 [Análise de junho e implicações para a viabilidade dos produtos](./2026-06-api.pt-BR.md) · [Boletim original](./2026-06_Evolucao_Varejo_API_Felipe_Figueiro.pdf)
 
