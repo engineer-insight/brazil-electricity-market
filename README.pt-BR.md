@@ -1,6 +1,6 @@
-# Mercado livre de energia e comercialização varejista
+# ![Mercado livre de energia e comercialização varejista | Felipe Figueiró](./assets/header-pt.svg)
 
-**Felipe Figueiró** · Engenheiro eletricista e consultor em energia · [ORCID](https://orcid.org/0009-0004-5838-2555)
+Comercialização varejista e concorrência no Brasil · [ORCID](https://orcid.org/0009-0004-5838-2555)
 
 **Português** · [English](./README.md) · [Portfólio de pesquisa](https://github.com/engineer-insight/engineer-insight/blob/main/README.pt-BR.md) · [Como citar](./CITATION.md)
 

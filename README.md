@@ -1,6 +1,6 @@
-# Brazilian electricity markets and retail competition
+# ![Brazilian electricity markets and retail competition | Felipe Figueiró](./assets/header-en.svg)
 
-**Felipe Figueiró** · Electrical engineer and energy consultant · [ORCID](https://orcid.org/0009-0004-5838-2555)
+Retail electricity competition in Brazil · [ORCID](https://orcid.org/0009-0004-5838-2555)
 
 [Português](./README.pt-BR.md) · **English** · [Research portfolio](https://github.com/engineer-insight) · [Citation guide](./CITATION.md)
 
